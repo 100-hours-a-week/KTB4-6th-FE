@@ -1,5 +1,7 @@
 import { NotificationsPage } from '@/views/notifications';
 
+export const unstable_dynamicStaleTime = 30;
+
 interface NotificationsProps {
   params: Promise<{ teamId: string }>;
 }

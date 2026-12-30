@@ -1,5 +1,7 @@
 import { TeamManagementPage } from '@/views/team-management';
 
+export const unstable_dynamicStaleTime = 30;
+
 interface TeamManageProps {
   params: Promise<{ teamId: string }>;
 }

@@ -1,5 +1,7 @@
 import { MeetingListPage } from '@/views/meeting-list';
 
+export const unstable_dynamicStaleTime = 30;
+
 interface MeetingsProps {
   params: Promise<{ teamId: string }>;
 }
