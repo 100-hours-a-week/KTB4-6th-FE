@@ -1,5 +1,7 @@
 import { CreditManagementPage } from '@/views/credit-management';
 
+export const unstable_dynamicStaleTime = 30;
+
 interface CreditManageProps {
   params: Promise<{ teamId: string }>;
 }

@@ -1,5 +1,7 @@
 import { DashboardPage } from '@/views/dashboard';
 
+export const unstable_dynamicStaleTime = 30;
+
 interface DashboardProps {
   params: Promise<{ teamId: string }>;
 }
